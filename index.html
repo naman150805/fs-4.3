@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ticket Booking System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    .seat-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 80px);
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .seat {
+      padding: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+    }
+    .available { background: #27ae60; }
+    .locked { background: #f39c12; }
+    .booked { background: #c0392b; cursor: not-allowed; }
+    #controls {
+      margin-top: 30px;
+    }
+    input, button {
+      padding: 10px;
+      margin: 5px;
+      font-size: 16px;
+    }
+    #message {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎟 Ticket Booking System</h1>
+  
+  <div class="seat-grid" id="seatGrid"></div>
+
+  <div id="controls">
+    <input type="number" id="seatId" placeholder="Seat ID (1-10)">
+    <input type="text" id="userId" placeholder="Enter User ID">
+    <button id="lockBtn">🔒 Lock Seat</button>
+    <button id="confirmBtn">✅ Confirm Booking</button>
+    <button id="refreshBtn">🔄 Refresh Seats</button>
+  </div>
+
+  <div id="message"></div>
+
+  <!-- Link your separate JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
